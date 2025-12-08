@@ -1,6 +1,6 @@
 <?php
 
-$server = "127.0.0.1:4306";
+$server = "localhost";
 $user = "root";
 $password = "";
 $nama_database = "upload_foto";
